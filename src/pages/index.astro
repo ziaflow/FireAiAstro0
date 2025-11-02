@@ -2,47 +2,102 @@
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { SITE_DESCRIPTION } from '../consts';
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<BaseHead title="ZiaFlow: Transforming Ideas into Digital Reality" description={SITE_DESCRIPTION} />
+		<style>
+			.hero {
+				display: grid;
+				grid-template-columns: 1fr;
+				gap: 2rem;
+				align-items: center;
+				text-align: center;
+                padding: 4rem 0;
+			}
+
+            .hero h1 {
+                font-size: 3.5rem;
+                font-weight: 700;
+                line-height: 1.2;
+                margin-bottom: 1rem;
+            }
+
+            .hero p {
+                font-size: 1.25rem;
+                max-width: 60ch;
+                margin: 0 auto 2rem;
+            }
+
+			.hero-buttons {
+				display: flex;
+				justify-content: center;
+				gap: 1rem;
+				margin-top: 1rem;
+			}
+
+			.button {
+				padding: 0.75rem 1.5rem;
+				border-radius: 4px;
+				text-decoration: none;
+				font-weight: bold;
+                background-color: #a22a36;
+				color: white;
+			}
+
+			.features {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+				gap: 2rem;
+				margin-top: 3rem;
+                text-align: left;
+			}
+
+			.feature {
+				border: 1px solid #eee;
+				padding: 2rem;
+				border-radius: 8px;
+			}
+
+            .feature h3 {
+                font-size: 1.5rem;
+                margin-bottom: 0.5rem;
+            }
+
+		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to
-				<a href="https://docs.astro.build/">read the docs</a>
-				or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out
-				<a href="https://github.com/Charca/astro-blog-template">astro-blog-template</a>
-				by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
+			<section class="hero">
+				<div class="hero-content">
+					<h1>Empowering Your Business with AI-Powered Digital Solutions</h1>
+					<p>
+                        Elevate your business with ZiaFlow, your partner in digital transformation. Based in Phoenix, Arizona, we specialize in crafting custom AI-powered software, developing responsive websites, and executing data-driven marketing strategies to help your business scale. We combine technical expertise with a deep understanding of your industry to deliver innovative solutions that drive measurable results and foster growth.​
+                    </p>
+					<div class="hero-buttons">
+						<a href="https://outlook.office.com/book/ZiaFlowIntake@ziaflow.com/?ismsaljsauthenabled" class="button">Book a Free Consultation</a>
+					</div>
+				</div>
+			</section>
+
+            <section class="features">
+                <div class="feature">
+                    <h3>Innovative Digital Strategies</h3>
+                    <p>We harness cutting-edge technology to solve real-world business problems.​</p>
+                </div>
+                <div class="feature">
+                    <h3>Tailored Web & Software Development</h3>
+                    <p>From e-commerce platforms to custom software, we build solutions that align with your unique goals.​</p>
+                </div>
+                <div class="feature">
+                    <h3>Results-Driven Marketing</h3>
+                    <p>Our services in SEO, PPC, and content marketing are designed to enhance your online presence and expand your reach.​</p>
+                </div>
+            </section>
 		</main>
 		<Footer />
 	</body>
